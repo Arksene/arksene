@@ -1,6 +1,6 @@
 # Hi, I'm Muhammad Eka Dwi Pratama 👋
 
-**Backend Developer** · Informatics Engineering graduate from Gunadarma University
+**Web Developer** · Informatics Engineering graduate from Gunadarma University
 
 I build REST APIs with Node.js/Express and I'm now focusing on **Go (Fiber)**.
 
