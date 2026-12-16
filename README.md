@@ -28,5 +28,5 @@ I build REST APIs with Node.js/Express and I'm now focusing on **Go (Fiber)**.
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=arksene&theme=dark&show_icons=true)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arksene&theme=dark&layout=compact)
